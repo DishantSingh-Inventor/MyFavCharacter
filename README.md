@@ -1,17 +1,33 @@
-# My Favourite Character – Roronoa Zoro
+# Roronoa Zoro – Tribute Page
 
-This is a simple website I created about my favourite anime character, Roronoa Zoro from One Piece.
+A clean and responsive web page dedicated to **Roronoa Zoro**, the "Pirate Hunter" and combatant of the Straw Hat Pirates from Eiichiro Oda's anime and manga series *One Piece*.
 
-The website includes a little information about his story, his dream of becoming the world's greatest swordsman, and why I admire his character.
+![Preview](https://images4.alphacoders.com/132/thumb-1920-1326247.png)
 
-I used HTML and CSS to build the page, with a dark green theme inspired by Zoro's character.
+## Live Demo
 
-What I Used
+Check out the live website: [https://dishantsingh-inventor.github.io/MyFavCharacter/](https://dishantsingh-inventor.github.io/MyFavCharacter/)
 
-HTML
+## About The Project
 
-CSS
+This project highlights key aspects of Roronoa Zoro's journey:
+- **Story & Ambition**: His goal to become the world's greatest swordsman and his mastery of the Three-Sword Style (Santoryu).
+- **Core Values**: Unwavering loyalty, discipline, and the promises that fuel his ambition.
+- **Memorable Quotes**: Powerful dialogue showcasing his sheer determination.
 
-Purpose
+The page features a dark emerald aesthetic themed after Zoro's trademark visual style, designed for readability across desktop and mobile screens.
 
-This project was created as a small practice project to improve my HTML and CSS skills while making something based on a character I like.
+## Built With
+
+- **HTML5**
+- **CSS3** (Flexbox, custom styling, responsive design)
+
+## Features
+
+- High-contrast, easy-to-read typography
+- Responsive card layout adaptable to mobile screens
+- Themed backdrop and clean color palette matching Zoro's signature green theme
+
+## Author
+
+Created by [Dishant Singh](https://github.com/DishantSingh-Inventor).
